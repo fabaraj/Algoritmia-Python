@@ -1,0 +1,5 @@
+nombre=input("Ingrese su nombre: ")
+print(nombre, "Te damos la Bienvenida")
+print("Te damos la Bienvenida", nombre)
+print("Hola", nombre, "Te damos la Bienvenida")
+print(f"Hola, {nombre}.\nTe damos la Bienvenida")
